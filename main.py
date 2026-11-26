@@ -17,7 +17,8 @@ TEXT = (
     "with care. Somewhere, a writer sat down and tried their best, and you "
     "met them halfway. That matters. I hope that when the reading ends, "
     "you get a quiet moment of your own: no entries, no scores, just "
-    "stillness. You've earned it. Thank you."
+    "stillness \u2014 the same stillness you gave every one of us. "
+    "You've earned it. Thank you."
 )
 
 
